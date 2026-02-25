@@ -1,0 +1,71 @@
+═══════════════════════════════════════════════════════════
+   🚀 DÉMARRAGE RAPIDE - VOTRE SITE WEB EN 5 MINUTES
+═══════════════════════════════════════════════════════════
+
+📦 FICHIERS INCLUS :
+--------------------
+✓ index.html           → Page d'accueil
+✓ publications.html    → Vos publications
+✓ projets.html         → Vos projets de recherche
+✓ enseignement.html    → Vos cours
+✓ blog.html            → Votre blog
+✓ contact.html         → Informations de contact
+✓ style.css            → Design du site
+✓ README.md            → Guide complet (lisez-le !)
+✓ .gitignore           → Configuration Git
+
+
+🎯 POUR METTRE EN LIGNE EN 3 ÉTAPES :
+--------------------------------------
+
+1️⃣ CRÉER UN DÉPÔT GITHUB
+   • Allez sur github.com
+   • Cliquez sur "New repository"
+   • Nommez-le : votrenom.github.io
+     (remplacez "votrenom" par votre nom d'utilisateur GitHub)
+   • Public ✓
+   • Créer !
+
+2️⃣ UPLOADER LES FICHIERS
+   • Dans le dépôt, cliquez sur "uploading an existing file"
+   • Glissez tous les fichiers (HTML, CSS, MD)
+   • Commit changes
+
+3️⃣ ACTIVER GITHUB PAGES
+   • Settings → Pages
+   • Source : Branch "main" + Folder "/ (root)"
+   • Save
+   • Votre site sera sur : https://votrenom.github.io
+
+
+✏️ PERSONNALISER LE SITE :
+--------------------------
+
+AVANT de mettre en ligne, remplacez dans les fichiers HTML :
+• "Votre Nom" → Votre vrai nom
+• "votre.email@institution.fr" → Votre email
+• "[Votre institution]" → Votre université/labo
+• La section "À propos" → Votre vraie biographie
+• Les publications d'exemple → Vos vraies publications
+
+PHOTO DE PROFIL :
+• Ajoutez une photo nommée "profile.jpg" (400x400 pixels recommandé)
+• Uploadez-la dans le même dossier que les autres fichiers
+
+
+💡 ASTUCE :
+-----------
+Lisez le fichier README.md pour des instructions détaillées
+et des astuces de personnalisation !
+
+
+🆘 PROBLÈME ?
+-------------
+• Vérifiez que le nom du dépôt est EXACTEMENT : votrenom.github.io
+• Attendez 1-2 minutes après l'activation de Pages
+• Consultez : https://docs.github.com/pages
+
+
+═══════════════════════════════════════════════════════════
+Bon courage avec votre site web ! 🎓
+═══════════════════════════════════════════════════════════

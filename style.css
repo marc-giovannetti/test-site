@@ -1,0 +1,230 @@
+/* Reset et styles de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff;
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Navigation */
+nav {
+    margin: 40px 0;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: #0066cc;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: #004499;
+    text-decoration: underline;
+}
+
+/* En-tête */
+header {
+    margin-bottom: 40px;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+h2 {
+    font-size: 1.8em;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+h3 {
+    font-size: 1.3em;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+/* Photo de profil */
+.profile-container {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.profile-photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-info {
+    flex: 1;
+    min-width: 300px;
+}
+
+.profile-info p {
+    margin: 10px 0;
+    line-height: 1.8;
+}
+
+/* Publications et projets */
+.publication-item,
+.project-item,
+.blog-post {
+    margin: 25px 0;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-left: 3px solid #0066cc;
+}
+
+.publication-item h3,
+.project-item h3,
+.blog-post h3 {
+    margin-top: 0;
+    color: #0066cc;
+}
+
+.publication-meta,
+.project-meta,
+.blog-meta {
+    color: #666;
+    font-size: 0.9em;
+    margin: 5px 0;
+}
+
+/* Liens */
+a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Contact */
+.contact-info {
+    margin: 20px 0;
+}
+
+.contact-info p {
+    margin: 10px 0;
+}
+
+/* Pied de page */
+footer {
+    margin-top: 60px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    text-align: center;
+    color: #666;
+    font-size: 0.9em;
+}
+
+/* Liste générale */
+ul {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+li {
+    margin: 8px 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+    
+    h1 {
+        font-size: 2em;
+    }
+    
+    h2 {
+        font-size: 1.5em;
+    }
+    
+    .profile-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .profile-photo {
+        width: 150px;
+        height: 150px;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* Styles pour le CV */
+.cv-section {
+    margin: 30px 0;
+}
+
+.cv-item {
+    margin: 15px 0;
+}
+
+.cv-date {
+    color: #666;
+    font-weight: 500;
+}
+
+/* Styles pour le blog */
+.blog-excerpt {
+    margin: 15px 0;
+    line-height: 1.7;
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+/* Boutons */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #0066cc;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: #004499;
+    text-decoration: none;
+}
